@@ -71,10 +71,9 @@ console.log("");
 // WRITE YOUR CODE BELOW:
 const skill = ["react", "nextjs", "tailwind"];
 const upperTech = skill.map(s => {
-    toUpperCase(s)
-})
-console.log(upperTech());
-
+    return s.toUpperCase();
+});
+console.log(upperTech);
 
 
 /**
@@ -85,6 +84,8 @@ console.log(upperTech());
  */
 
 // WRITE YOUR CODE BELOW:
+// const numbers = [10, 20, 30];
+
 
 
 /**
